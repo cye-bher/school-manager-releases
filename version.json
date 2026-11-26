@@ -1,6 +1,6 @@
 {
-  "version": "6.5.0",
-  "download_url": "https://github.com/cye-bher/school-manager-releases/releases/tag/6.5.0/school-manager-javafx-fat.jar",
+  "version": "6.5.1",
+  "download_url": "https://github.com/cye-bher/school-manager-releases/releases/tag/6.5.1/school-manager-javafx-fat.jar",
   "release_notes": "major update",
   "mandatory": false
 }
