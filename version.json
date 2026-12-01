@@ -1,7 +1,7 @@
 {
-  "version": "6.5.3",
-  "download_url": "https://github.com/cye-bher/school-manager-releases/releases/tag/6.5.3/remote-server.jar",
-  "download_url": "https://github.com/cye-bher/school-manager-releases/releases/tag/6.5.3/school-manager-web.jar",
+  "version": "6.5.4",
+  "download_url": "https://github.com/cye-bher/school-manager-releases/releases/tag/6.5.4/remote-server.jar",
+  "download_url": "https://github.com/cye-bher/school-manager-releases/releases/tag/6.5.4/school-manager-web.jar",
   "release_notes": "major update",
   "mandatory": false
 }
