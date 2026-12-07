@@ -1,5 +1,5 @@
 {
-  "version": "6.6.6",
+  "version": "6.6.7",
   "download_url": "https://github.com/cye-bher/school-manager-releases/releases/download/6.6.7/school-manager-javafx-fat.jar",
   "web_download_url": "https://github.com/cye-bher/school-manager-releases/releases/download/6.6.7/school-manager-web.jar",
   "release_notes": "save error/ white page fixed",
