@@ -1,7 +1,7 @@
 {
-  "version": "7.1.0",
-  "download_url": "https://github.com/cye-bher/school-manager-releases/releases/download/7.1.0/school-manager-javafx-fat.jar",
-  "web_download_url": "https://github.com/cye-bher/school-manager-releases/releases/download/7.1.0/school-manager-web.jar",
+  "version": "7.1.1",
+  "download_url": "https://github.com/cye-bher/school-manager-releases/releases/download/7.1.1/school-manager-javafx-fat.jar",
+  "web_download_url": "https://github.com/cye-bher/school-manager-releases/releases/download/7.1.1/school-manager-web.jar",
   "release_notes": "conduct and interest added",
   "mandatory": false
 }
